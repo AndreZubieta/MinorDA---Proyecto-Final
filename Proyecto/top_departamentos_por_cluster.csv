@@ -1,0 +1,64 @@
+cluster,department,purchase_count
+0,produce,3730424
+0,dairy eggs,2083804
+0,snacks,1144036
+0,beverages,1121369
+0,frozen,923462
+0,pantry,723198
+0,bakery,454665
+0,deli,420448
+0,canned goods,419341
+0,dry goods pasta,341837
+0,household,305471
+0,meat seafood,287168
+0,breakfast,282859
+0,personal care,183082
+0,babies,132978
+0,international,102050
+0,alcohol,71541
+0,pets,42476
+0,missing,34532
+0,other,14720
+0,bulk,12568
+1,produce,4784346
+1,dairy eggs,2766385
+1,snacks,1438938
+1,beverages,1264938
+1,frozen,1010158
+1,pantry,889474
+1,bakery,589414
+1,deli,511177
+1,canned goods,495761
+1,dry goods pasta,406209
+1,breakfast,345864
+1,meat seafood,331970
+1,household,314517
+1,babies,261361
+1,personal care,193956
+1,international,129290
+1,alcohol,55920
+1,pets,41592
+1,missing,31436
+1,bulk,19366
+1,other,16470
+2,produce,1373608
+2,dairy eggs,780878
+2,snacks,423438
+2,beverages,417868
+2,frozen,403238
+2,pantry,344147
+2,canned goods,199755
+2,bakery,181102
+2,deli,163915
+2,dry goods pasta,157294
+2,household,154664
+2,meat seafood,120100
+2,breakfast,110346
+2,personal care,91655
+2,international,49815
+2,babies,44404
+2,alcohol,31833
+2,pets,18153
+2,missing,11428
+2,other,6896
+2,bulk,3998
